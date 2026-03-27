@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "commander": "14.0.3",
-    "handlebars": "4.7.8",
+    "handlebars": "4.7.9",
     "moment": "^2.29.4",
     "playwright": "1.58.2",
     "png-chunk-text": "1.0.0",
